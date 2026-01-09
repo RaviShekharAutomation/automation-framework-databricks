@@ -1,0 +1,23 @@
+recipients:
+  pass:
+    - ravi.x.gupta1@goindigo.in
+    - ravi.gupta1@bizmetric.com
+    - ravishek@gmail.com
+    - anupam.x.khandelwal1@goindigo.in
+#    - ASHISH.AGGARWAL@goIndiGo.in
+#    - rughwed.x.kini@goindigo.in
+#    - suraj.x.satpute@goindigo.in
+#    - Deepshikha.Arya@bizmetric.com
+#    - Deepshikha.x.Arya@goIndiGo.in
+    - anupam.khandelwal@bizmetric.com
+  fail:
+    - ravi.x.gupta1@goindigo.in
+#    - suraj.x.satpute@goindigo.in
+    - ravi.gupta1@bizmetric.com
+    - anupam.khandelwal@bizmetric.com
+#    - ASHISH.AGGARWAL@goIndiGo.in
+#    - rughwed.x.kini@goindigo.in
+    - anupam.x.khandelwal1@goindigo.in
+
+smtp_server: "smtp.gmail.com"
+port: 587

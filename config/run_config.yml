@@ -1,0 +1,40 @@
+services: # write only that service that you need to run rest either delete it or comment it
+  - powerBi
+#  - snowflake
+#  - sql
+#  - xls
+#  - csv
+#  - api
+
+snowflake:
+  server_name: "your_server_address"
+  database_name: "your_database_name"
+  schema_name: "your_schema_name"
+  conn_environ: "prod"  # options: prod, preprod, qa
+  testing_method: "comparison"  # options: comparison, logic_validation
+  additional_requirements: []  # add more if needed
+
+powerBi:
+  dashboard_name:
+    - unify
+    - unify_cx
+    - unify_app
+    - ott_otp_source_target
+    - Moca_validation
+
+  route: "url" #Ui
+  testing_method: "ui_data_validation"  # options: ui_functionality_validation, ui_data_validation
+  additional_details: []  # add more if needed
+
+sql:
+  server_name: "your_sql_server"
+  database_name: "your_database_name"
+  schema_name: "your_schema_name"
+  additional_requirements: []
+
+api:
+  api_name: "your_api_name"
+  endpoint: "https://api.example.com"
+  method: "GET"  # or POST
+  headers: {}
+  params: {}

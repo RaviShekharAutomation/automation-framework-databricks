@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+.env
+output/*.xlsx
+.idea/
+.venv/

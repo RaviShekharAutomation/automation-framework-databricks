@@ -1,0 +1,13 @@
+chrome_options:
+  arguments:
+    - "--disable-notifications"
+    - "--disable-popup-blocking"
+    - "--disable-geolocation"
+    - "--start-maximized"
+
+
+  prefs:
+    profile.default_content_setting_values.geolocation: 2
+    profile.default_content_setting_values.notifications: 2
+    profile.managed_default_content_settings.usb_guard: 2
+    profile.managed_default_content_settings.bluetooth_guard: 2

@@ -1,0 +1,96 @@
+
+#------------------------------For Multiple Pages ------------------------------------------
+
+
+powerbi:
+  dashboards:
+    unify:
+      url_template: "https://app.powerbi.com/groups/256a7517-3b72-4c07-8878-2a09c6571491/reports/{report_id}/ReportSectionde0bc3fa2887f4fceeb0?ctid=73f2e714-a32e-4697-9449-dffe1df8a5d5&experience=power-bi&clientSideAuth=0"
+
+      report_ids:
+        Digital: "8abb8671-812c-487a-b736-a7aec5d9c36c"
+        IFS:     "49de90c4-8800-4eb0-ac2e-e7ca5623e88f"
+        AOCS:    "cca9afff-8b2e-463c-ba57-5582d319fa2b"
+
+
+      xpaths:
+        start_calendar_xpath: "(//div[@aria-label='Response Date ']//div[@class='date-slicer-control date-slicer-datepicker-wrapper']//button)[1]"
+        end_calendar_xpath:   "(//div[@aria-label='Response Date ']//div[@class='date-slicer-control date-slicer-datepicker-wrapper']//button)[2]"
+        input_box_xpath_start_date: "(//div[@aria-label='Response Date ']//visual-modern//div//input[contains(@class,'date-slicer')])[1]"
+        input_box_xpath_end_date:   "(//div[@aria-label='Response Date ']//visual-modern//div//input[contains(@class,'date-slicer')])[2]"
+        clear_filter: "//div[contains(text(),'Clear')]"
+
+      # Optional UI route (fallback only)
+      ui:
+        nps_button_xpath: "//button[normalize-space()='NPS Performance']"
+        domain_option_xpath_template: "//span[normalize-space(text())='{{DOMAIN}}']"
+
+    unify_cx:
+      url: "https://app.powerbi.com/groups/a4e2851a-b237-404b-9222-118d46a675ec/reports/9000c33d-f418-468a-b917-0c1541136513/72e98e577fac689d9492?ctid=73f2e714-a32e-4697-9449-dffe1df8a5d5&experience=power-bi&clientSideAuth=0"
+
+      xpaths:
+        xpath_card: "//visual-container//div[contains(@aria-label,'{kpi}')]//p//following-sibling::p"
+        page_navigation_xpath: "//visual-container//div[contains(@aria-label,'Page navigation')]//p/..//*[local-name()='svg' and contains(@class,'tileSVG')]//*[local-name()='path' and contains(@class,'fill') ]"
+
+    unify_app:
+      url: "https://app.powerbi.com/groups/a4e2851a-b237-404b-9222-118d46a675ec/reports/9000c33d-f418-468a-b917-0c1541136513/5ece2ba89080d0401e2e?ctid=73f2e714-a32e-4697-9449-dffe1df8a5d5&experience=power-bi&clientSideAuth=0"
+      xpaths:
+        kpi_card_xpath: "//div[contains(@class,' scroll-scrollx_visible')]//div[contains(@class,'row small-multiples-grid-row-wrapper')]"
+        scroll_bar_xpath: "//div[contains(@class,'scroll-element scroll-x ')]//div[contains(@class,'scroll-bar')]"
+        graph_rect_xpath: "//*[local-name()='svg' and contains(@aria-label,'Plot area')]//*[local-name() = 'rect']"
+        main_kpi_name_xpath: "//div[@data-testid='visual-title']//h3"
+        main_kpi_value_xpath: "//div[@data-testid='visual-title']/../..//*[local-name() ='tspan']"
+        related_kpi_name_xpath: "(//div[@class='small-multiples-grid-body'])[4]//div[contains(@style,'Segoe')]"
+        related_kpi_value_xpath: "//*[local-name()='svg' and contains(@class,'card') and contains(@aria-label,'Compare')]//*[local-name() = 'tspan']"
+
+    ott_otp_source_target:
+      url_source: "https://app.powerbi.com/groups/me/reports/1295b56b-c3e5-4b3d-83f4-2fa2f5a05e10/e105798c0bba0e9dd287?experience=power-bi&clientSideAuth=0"
+      url_target: "https://app.powerbi.com/groups/me/reports/d4845d94-7cf6-4ade-b90a-e7193d811590/9088cb641c09320276d0?ctid=73f2e714-a32e-4697-9449-dffe1df8a5d5&experience=power-bi"
+
+      xpaths:
+        XPATH_METRICS_NAMES: "//*[local-name()='svg' and contains(@class, 'card')]//*[local-name()='text' and contains(@class,'label')]"
+        XPATH_METRICS_VALUES: "//*[local-name()='svg' and contains(@class, 'card')]//*[local-name()='text' and contains(@class,'value') and contains(@style,'28')]"
+        XPATH_TODAY_BTN: "(//div[@aria-label='DAYTYPE']//div[@role='option']//span)[1]"
+        XPATH_YESTERDAY_BTN: "(//div[@aria-label='DAYTYPE']//div[@role='option']//span)[2]"
+
+    Moca_validation:
+      url_dgca_src: "http://civilaviation.gov.in/"
+
+
+
+
+
+
+
+
+
+
+  settings:
+    date_offset_days: 1
+    domain: "UnifyCX"
+    kpi_list:
+      - "NPS"
+      - "OTP"
+      - "Booking"
+      - "Pre"
+      - "Check"
+      - "Boarding"
+      - "On-Board"
+      - "Snacks"
+      - "On Arrival"
+      - "CSAT"
+      - "Revenue"
+      - "Email"
+      - "Social"
+    nav_index_map:
+      Booking: 0
+      CSAT: 2
+      Email: 3
+    scroll_offset_px: 30
+    related_kpi_name_order: [ 0,2,3,1 ]
+
+
+
+
+
+

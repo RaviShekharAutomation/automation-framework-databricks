@@ -1,0 +1,28 @@
+
+# PowerBI Automation – requirements.txt
+# Minimal, production-friendly dependencies for  Selenium + Power BI automation.
+
+
+# Core automation & browser control
+selenium>=4.25
+webdriver-manager>=4.0
+
+# Data handling
+pandas>=2.2
+PyYAML>=6.0
+
+# Excel engines
+openpyxl>=3.1   # .xlsx read/write for pandas.to_excel
+xlrd>=2.0       # .xls read (only if you ever need to read legacy .xls)
+
+# Optional (uncomment if you add retries around flaky waits)
+# tenacity>=8.2
+
+
+Notes
+selenium: Browser automation, element waits, frames, Actions—all core flows.
+webdriver-manager: Automatic ChromeDriver management
+pandas: Combined DataFrame build (Domain | Metric | Value | AsOfDate) + Excel export.
+PyYAML: Config loader (powerBi_config.yml, run_config.yml, etc.).
+openpyxl: .xlsx write engine for pandas.to_excel.
+xlrd: Sirf legacy .xls read ke liye (optional, but added for completeness).
